@@ -1,7 +1,7 @@
 # Known Issues #
 
 ## All ##
-  * won't install with a great many errors. This seems to be an issue with Go 1.3 and both the Linux and MacOS platforms. Make sure you upgrade to Go version 1.3.1 to fix this issue. Make users may need export CC=clang environmental variable.
+  * won't install with a great many errors. This seems to be an issue with Go 1.3 and both the Linux and MacOS platforms. Make sure you upgrade to Go version 1.3.1 to fix this issue. OSX users may need export CC=clang environmental variable.
   * garbled/odd output - This is likely due to using goroutines. Please see the [Concurrency](Concurrency.md) page for details.
   * Unicode/UTF-8 characters not displaying properly - There are a number of issues which may cause this. One, you need to make sure you version of curses has been compiled with UTF-8 support and that you're linking to the correct library which supports it. Second, you will need to call C's setlocale(LC\_ALL, "") prior to initializing Goncurses. This can be done via cgo or possibly some other third party Go library.
   * flickering - This is a big topic but the short answer is that it's probably not goncurses fault. Please see the page on [Optimizing](Optimizing.md) for tips to improving your Goncurses code.
