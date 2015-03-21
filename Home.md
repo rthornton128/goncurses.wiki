@@ -14,7 +14,7 @@ _**Windows users**_ please see the wiki for [Windows Installation](WindowsInstal
 
 # Installation #
 ```
-$go get code.google.com/p/goncurses
+$go get github.com/rthornton128/goncurses
 ```
 
 # Current Status #
