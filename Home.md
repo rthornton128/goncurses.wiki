@@ -5,19 +5,19 @@ Goncurses is still in development and the API is not entirely stable. If at all 
 
 If you run into any problems, please see the [Known Issues](KnownIssues.md) section of the wiki prior to filing an issue report to make sure it hasn't already been covered.
 
-_**Windows users**_ please see the wiki for [Windows Installation](WindowsInstallation.md) for prerequisites and installation instructions.
-
-# Prerequisites #
+## Prerequisites
 
   * Working pkg-config installed
   * Ncurses 5.9 development libraries installed (Mac users - ncurses 5.9.20110404 from [Mac Ports](http://www.macports.org) should work.)
 
-# Installation #
-```
-$go get github.com/rthornton128/goncurses
-```
+## Installation - Linux
+`$go get github.com/rthornton128/goncurses`
 
-# Current Status #
+## Windows and OSX Installation
+* [OSX](OSXInstallation.md)
+* [Windows](WindowsInstallation.md)
+
+## Current Status
 
 Goncurses is in a fairly usable state. Most, if not all, of the core functions have been implemented already and many of the remaining functions have either a niche use or are duplicate features from other functions.
 
