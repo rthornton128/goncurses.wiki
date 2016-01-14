@@ -7,8 +7,8 @@ If you run into any problems, please see the [Known Issues](KnownIssues.md) sect
 
 ## Prerequisites
 
-  * Working pkg-config installed
-  * Ncurses 5.9 development libraries installed (Mac users - ncurses 5.9.20110404 from [Mac Ports](http://www.macports.org) should work.)
+  * pkg-config
+  * Ncurses development libraries
 
 ## Installation - Linux
 `$go get github.com/rthornton128/goncurses`
