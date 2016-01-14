@@ -9,7 +9,7 @@ Tthe latest version of ncurses at the time of writing is 6.0 and is backwards co
 * [MacPorts](https://www.macports.org/ports.php?by=library&substr=ncurses) - includes the .pc files required for pkg-config support of ncurses. Use this version for the easiest setup.
 * [Homebrew](https://github.com/Homebrew/homebrew-dupes) - **See Below**
 
-**Warning** - Homebrew does not install ncurses with pkg-config support. You will need to do some work to set this up or make some changes to goncurses. This blog describes how to setup this version for pkg-config but use at your own risk.
+**Warning** - Homebrew does not install ncurses with pkg-config support. You will need to do some work to set this up or make some changes to goncurses. This [blog]((http://mrcook.uk/how-to-install-go-ncurses-on-mac-osx)) describes how to setup this version for pkg-config but use at your own risk.
 
 ## Install Goncurses
 `$ go get github.com/rthornton128/goncurses`
