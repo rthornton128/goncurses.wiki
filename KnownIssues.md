@@ -5,6 +5,8 @@
   * garbled/odd output - This is likely due to using goroutines. Please see the [Concurrency](Concurrency.md) page for details.
   * Unicode/UTF-8 characters not displaying properly - There are a number of issues which may cause this. One, you need to make sure you version of curses has been compiled with UTF-8 support and that you're linking to the correct library which supports it. Second, you will need to call C's setlocale(LC\_ALL, "") prior to initializing Goncurses. This can be done via cgo or possibly some other third party Go library.
   * flickering - This is a big topic but the short answer is that it's probably not goncurses fault. Please see the page on [Optimizing](Optimizing.md) for tips to improving your Goncurses code.
+  * Window resizing not working. See #32 or #34 for the solution. #51 may be another solution.
+
 
 ## Linux ##
   * F1 key launches help and isn't captured by ncurses. This is not a goncurses issue nor an ncurses one and is commonly found by users running gnome-terminal. This is because the F1 key is mapped to the application and the event is captured by the Gtk bindings. It therefore is not propagated to the ncurses terminal layer. A temporary way to override this behavior would be to make a system call via exec calling gconf or gsettings (gnome 2 and 3 respectively) to override Apps->gnome-terminal->keybindings.
