@@ -5,7 +5,7 @@
   * garbled/odd output - This is likely due to using goroutines. Please see the [Concurrency](Concurrency.md) page for details.
   * Unicode/UTF-8 characters not displaying properly - There are a number of issues which may cause this. One, you need to make sure you version of curses has been compiled with UTF-8 support and that you're linking to the correct library which supports it. Second, you will need to call C's setlocale(LC\_ALL, "") prior to initializing Goncurses. This can be done via cgo or possibly some other third party Go library.
   * flickering - This is a big topic but the short answer is that it's probably not goncurses fault. Please see the page on [Optimizing](Optimizing.md) for tips to improving your Goncurses code.
-  * Window resizing not working. See #32 or #34 for the solution. #51 may be another solution.
+  * Window resizing not working. See [#32](https://github.com/rthornton128/goncurses/issues/32) or [#34](https://github.com/rthornton128/goncurses/issues/34) for the solution. [#51](https://github.com/rthornton128/goncurses/issues/51) may be another solution.
 
 
 ## Linux ##
