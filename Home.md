@@ -11,7 +11,18 @@ If you run into any problems, please see the [Known Issues](KnownIssues.md) sect
   * Ncurses development libraries
 
 ## Installation - Linux
-`$go get github.com/rthornton128/goncurses`
+```
+go get github.com/rthornton128/goncurses
+```
+
+### CGO Linker Flag Error
+If you receive an error when `go get`'ing this package, you can fix this by exporting the following environmental variable:
+
+```
+export CGO_LDFLAGS_ALLOW="-Wl,-Bsymbolic-functions"
+```
+
+See: https://github.com/rthornton128/goncurses/issues/50
 
 ## Windows and OSX Installation
 * [OSX](OSXInstallation.md)
