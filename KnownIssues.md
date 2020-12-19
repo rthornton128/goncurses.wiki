@@ -3,9 +3,10 @@
 ## All ##
   * won't install with a great many errors. This seems to be an issue with Go 1.3 and both the Linux and MacOS platforms. Make sure you upgrade to Go version 1.3.1 to fix this issue. OSX users may need export CC=clang environmental variable.
   * garbled/odd output - This is likely due to using goroutines. Please see the [Concurrency](Concurrency.md) page for details.
-  * Unicode/UTF-8 characters not displaying properly - There are a number of issues which may cause this. One, you need to make sure you version of curses has been compiled with UTF-8 support and that you're linking to the correct library which supports it. Second, you will need to call C's setlocale(LC\_ALL, "") prior to initializing Goncurses. This can be done via cgo or possibly some other third party Go library.
+  * Unicode/UTF-8 characters not displaying properly - There are a number of issues which may cause this. One, you need to make sure your version of ncurses has been compiled with UTF-8 support and that you're linking to the correct library which supports it. Second, you will need to call C's setlocale(LC\_ALL, "") prior to initializing Goncurses. This can be done via cgo or possibly some other third party Go library.
   * flickering - This is a big topic but the short answer is that it's probably not goncurses fault. Please see the page on [Optimizing](Optimizing.md) for tips to improving your Goncurses code.
   * Window resizing not working. See [#32](https://github.com/rthornton128/goncurses/issues/32) or [#34](https://github.com/rthornton128/goncurses/issues/34) for the solution. [#51](https://github.com/rthornton128/goncurses/issues/51) may be another solution.
+  * CGO error like `invalid flag in pkg-config --libs` or similar - CGO limits which C or LD (linker) flags can be passed to it. You either need to allow the blocked flags with the environment variables `CGO_CFLAGS_ALLOW` and `CGO_LDFLAGS_ALLOW`. See the [CGO docs](https://golang.org/cmd/cgo/) for details. More information can be found in issue [#55](https://github.com/rthornton128/goncurses/issues/55).
 
 
 ## Linux ##
