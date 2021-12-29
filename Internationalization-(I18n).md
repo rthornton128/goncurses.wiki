@@ -7,7 +7,7 @@ Additionally, not all distributions install the `libncursesw` library by default
 There following steps are untested but should be all that's necessary to enable UTF-8 characters in your Goncurses program. 
 
 1. Clone the goncuses repository.
-2. Change [goncurses.go](https://github.com/rthornton128/goncurses/blob/master/ncurses.go#L11) from `-lncurses` to `-lncursesw`.
+2. Change [ncurses.go](https://github.com/rthornton128/goncurses/blob/master/ncurses.go#L11) from `-lncurses` to `-lncursesw`.
 3. Find a locale library for golang and change the locale in your program to what ncurses would expect. A popular library seems to be [go-locale](https://github.com/Xuanwo/go-locale).
 
 # Potential Issues
