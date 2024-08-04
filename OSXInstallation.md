@@ -13,3 +13,6 @@ Tthe latest version of ncurses at the time of writing is 6.0 and is backwards co
 
 ## Install Goncurses
 `$ go get github.com/rthornton128/goncurses`
+
+## Potential issues with Homebrew or M1s
+Homebrew may not install `pkg-config` files for `ncurses` libraries. In such an event, `goncurses` will fail to build as it utilizes `pkg-config` to find the C libraries when binding them. A potential solution/workaround can be found in this [issue comment](https://github.com/rthornton128/goncurses/issues/69#issuecomment-1278196459).
